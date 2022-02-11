@@ -6,3 +6,6 @@
 
 
 ### Øvelse 1: [UML use case + dokument](https://github.com/gamertrollerdk/Studieteknik/wiki/UML-og-Use-Case)
+
+
+### Øvelse 2: 
