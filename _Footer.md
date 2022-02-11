@@ -5,4 +5,4 @@
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
 
-### Øvelse 1:
+### Øvelse 1: [UML use case + dokument](https://github.com/gamertrollerdk/Studieteknik/wiki/UML-og-Use-Case)
