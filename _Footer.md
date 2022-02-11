@@ -3,3 +3,6 @@
 
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
+
+
+### Øvelse 1:
